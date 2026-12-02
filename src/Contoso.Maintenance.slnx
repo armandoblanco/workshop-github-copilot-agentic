@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Contoso.Maintenance.Api.Tests/Contoso.Maintenance.Api.Tests.csproj" />
+  <Project Path="Contoso.Maintenance.Api/Contoso.Maintenance.Api.csproj" />
+</Solution>

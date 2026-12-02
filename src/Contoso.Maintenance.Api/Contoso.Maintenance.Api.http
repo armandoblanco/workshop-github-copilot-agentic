@@ -1,0 +1,37 @@
+### Variables
+@baseUrl = http://localhost:5080
+
+### Información del servicio
+GET {{baseUrl}}/
+
+### Listar equipos
+GET {{baseUrl}}/api/equipment
+
+### Consultar un equipo
+GET {{baseUrl}}/api/equipment/BOM-001
+
+### Listar órdenes de mantenimiento
+GET {{baseUrl}}/api/work-orders
+
+### Consultar una orden
+GET {{baseUrl}}/api/work-orders/1
+
+### Crear una orden
+POST {{baseUrl}}/api/work-orders
+Content-Type: application/json
+
+{
+  "equipmentId": "VAL-003",
+  "title": "Revisión de fugas en empaques",
+  "description": "Reporte del operador de turno",
+  "priority": "High",
+  "scheduledDate": "2027-01-15"
+}
+
+### Cambiar el estado de una orden
+PATCH {{baseUrl}}/api/work-orders/1/status
+Content-Type: application/json
+
+{
+  "status": "InProgress"
+}

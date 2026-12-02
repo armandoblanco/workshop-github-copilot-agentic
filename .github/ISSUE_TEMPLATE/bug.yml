@@ -1,0 +1,27 @@
+name: Bug
+description: Un comportamiento de la API que no cumple una regla de negocio.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: comportamiento-actual
+    attributes:
+      label: Comportamiento actual
+      description: Qué pasa hoy. Incluye el endpoint y los datos usados.
+    validations:
+      required: true
+  - type: textarea
+    id: comportamiento-esperado
+    attributes:
+      label: Comportamiento esperado
+      description: Qué debería pasar según la regla de negocio.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      description: Lista verificable. GitHub Copilot la usa como especificación.
+      value: |
+        - [ ]
+    validations:
+      required: true
